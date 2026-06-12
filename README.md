@@ -1,2 +1,2 @@
 # eval-genai-dentistry
-Evaluating Multimodal ChatGPT for AI-Guided Dental Education: An Image-Based Benchmark Across Question Types with Student and Expert Comparison
+Benchmarking Multimodal LLMs on Dental Chart Image Interpretation: A Comparison with Students and Clinicians
